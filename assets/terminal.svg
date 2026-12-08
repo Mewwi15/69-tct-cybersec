@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="932" height="372" viewBox="0 0 932 372" role="img" aria-labelledby="t">
+<title id="t">Terminal: whoami - Pongsakorn Srisakat (Mewwi), student ID 6802041510066</title>
+<style>
+text{font:18px 'SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace}
+.all{animation:fade 16.0s linear infinite}
+.blink{animation:blink 1s steps(1,end) infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes cv0{0%{transform:translateX(0);animation-timing-function:steps(1,end)}3.750%{transform:translateX(21.6px);animation-timing-function:steps(1,end)}6.562%{transform:translateX(21.6px);animation-timing-function:steps(6,end)}9.750%{transform:translateX(86.4px);animation-timing-function:steps(1,end)}12.875%,100%{transform:translateX(960px)}}
+@keyframes cu0{0%{opacity:0;animation-timing-function:steps(1,end)}3.750%,100%{opacity:1}}
+@keyframes cv1{0%{transform:translateX(0);animation-timing-function:steps(1,end)}12.875%,100%{transform:translateX(960px)}}
+@keyframes cv2{0%{transform:translateX(0);animation-timing-function:steps(1,end)}16.313%{transform:translateX(21.6px);animation-timing-function:steps(1,end)}19.125%{transform:translateX(21.6px);animation-timing-function:steps(18,end)}28.688%{transform:translateX(216.0px);animation-timing-function:steps(1,end)}31.813%,100%{transform:translateX(960px)}}
+@keyframes cu2{0%{opacity:0;animation-timing-function:steps(1,end)}16.313%,100%{opacity:1}}
+@keyframes cv3{0%{transform:translateX(0);animation-timing-function:steps(1,end)}31.813%,100%{transform:translateX(960px)}}
+@keyframes cv4{0%{transform:translateX(0);animation-timing-function:steps(1,end)}35.250%{transform:translateX(21.6px);animation-timing-function:steps(1,end)}38.063%{transform:translateX(21.6px);animation-timing-function:steps(31,end)}54.531%{transform:translateX(356.4px);animation-timing-function:steps(1,end)}57.656%,100%{transform:translateX(960px)}}
+@keyframes cu4{0%{opacity:0;animation-timing-function:steps(1,end)}35.250%,100%{opacity:1}}
+@keyframes cv5{0%{transform:translateX(0);animation-timing-function:steps(1,end)}57.656%,100%{transform:translateX(960px)}}
+@keyframes cv6{0%{transform:translateX(0);animation-timing-function:steps(1,end)}61.094%,100%{transform:translateX(21.6px)}}
+@keyframes cu6{0%{opacity:0;animation-timing-function:steps(1,end)}61.094%,100%{opacity:1}}
+@keyframes fade{0%,93.750%{opacity:1}97.500%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cv{display:none}.all{animation:none}}
+</style>
+<defs>
+ <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+ <filter id="blur" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="7"/></filter>
+ <clipPath id="inner"><rect x="18" y="61" width="896" height="293"/></clipPath>
+</defs>
+<rect x="16" y="16" width="900" height="340" rx="14" fill="url(#edge)" opacity=".35" filter="url(#blur)"/>
+<rect x="16" y="16" width="900" height="340" rx="14" fill="#0d1117"/>
+<path d="M16,60 V30 A14,14 0 0 1 30,16 H902 A14,14 0 0 1 916,30 V60 Z" fill="#161b22"/>
+<line x1="16" x2="916" y1="60" y2="60" stroke="#30363d"/>
+<circle cx="40" cy="38" r="6.5" fill="#ff5f56"/>
+<circle cx="62" cy="38" r="6.5" fill="#ffbd2e"/>
+<circle cx="84" cy="38" r="6.5" fill="#27c93f"/>
+<text x="466.0" y="43" text-anchor="middle" fill="#8b949e" style="font-size:14px">mewwi@tct: ~/69-tct-cybersec</text>
+<g class="all" clip-path="url(#inner)">
+  <text x="48" y="106" xml:space="preserve" textLength="86.4" lengthAdjust="spacing"><tspan fill="#f472b6">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+  <text x="48" y="140" xml:space="preserve" textLength="291.6" lengthAdjust="spacing"><tspan fill="#22d3ee">Pongsakorn Srisakat </tspan><tspan fill="#a78bfa">(Mewwi)</tspan></text>
+  <text x="48" y="174" xml:space="preserve" textLength="216.0" lengthAdjust="spacing"><tspan fill="#f472b6">$ </tspan><tspan fill="#e6edf3">cat student_id.txt</tspan></text>
+  <text x="48" y="208" xml:space="preserve" textLength="140.4" lengthAdjust="spacing"><tspan fill="#fbbf24">6802041510066</tspan></text>
+  <text x="48" y="242" xml:space="preserve" textLength="356.4" lengthAdjust="spacing"><tspan fill="#f472b6">$ </tspan><tspan fill="#e6edf3">./learn --course cyber-security</tspan></text>
+  <text x="48" y="276" xml:space="preserve" textLength="313.2" lengthAdjust="spacing"><tspan fill="#4ade80">[ OK ] </tspan><tspan fill="#94a3b8">secure coding mode: </tspan><tspan fill="#4ade80" font-weight="700">ON</tspan></text>
+  <text x="48" y="310" xml:space="preserve" textLength="21.6" lengthAdjust="spacing"><tspan fill="#f472b6">$ </tspan></text>
+  <g class="cv" style="animation:cv0 16.0s infinite"><rect x="46" y="85" width="900" height="30" fill="#0d1117"/><g style="animation:cu0 16.0s infinite"><rect x="48" y="90" width="10.8" height="21" rx="1.5" fill="#22d3ee"/></g></g>
+  <g class="cv" style="animation:cv1 16.0s infinite"><rect x="46" y="119" width="900" height="30" fill="#0d1117"/></g>
+  <g class="cv" style="animation:cv2 16.0s infinite"><rect x="46" y="153" width="900" height="30" fill="#0d1117"/><g style="animation:cu2 16.0s infinite"><rect x="48" y="158" width="10.8" height="21" rx="1.5" fill="#22d3ee"/></g></g>
+  <g class="cv" style="animation:cv3 16.0s infinite"><rect x="46" y="187" width="900" height="30" fill="#0d1117"/></g>
+  <g class="cv" style="animation:cv4 16.0s infinite"><rect x="46" y="221" width="900" height="30" fill="#0d1117"/><g style="animation:cu4 16.0s infinite"><rect x="48" y="226" width="10.8" height="21" rx="1.5" fill="#22d3ee"/></g></g>
+  <g class="cv" style="animation:cv5 16.0s infinite"><rect x="46" y="255" width="900" height="30" fill="#0d1117"/></g>
+  <g class="cv" style="animation:cv6 16.0s infinite"><rect x="46" y="289" width="900" height="30" fill="#0d1117"/><g style="animation:cu6 16.0s infinite"><rect class="blink" x="48" y="294" width="10.8" height="21" rx="1.5" fill="#22d3ee"/></g></g>
+</g>
+<rect x="16" y="16" width="900" height="340" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.5" stroke-opacity=".8"/>
+</svg>

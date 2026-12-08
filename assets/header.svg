@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
+<title id="t">Cyber Security - Student Profile 69-TCT</title>
+<style>
+.mono{font-family:'SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace}
+.sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.rain{font:600 16px 'SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace;animation:rain linear infinite}
+@keyframes rain{from{transform:translateY(-320px)}to{transform:translateY(330px)}}
+.grid{animation:grid 6s linear infinite}
+@keyframes grid{to{transform:translate(-40px,-40px)}}
+.glow{animation:pulse 5s ease-in-out infinite}
+.glow2{animation:pulse 7s ease-in-out infinite reverse}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 3s ease-out infinite}
+@keyframes ring{from{transform:scale(.75);opacity:.8}to{transform:scale(1.55);opacity:0}}
+.orbit{transform-origin:230px 160px;animation:spin 9s linear infinite}
+.orbit2{transform-origin:230px 160px;animation:spin 14s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.shackle{animation:lock 4s ease-in-out infinite}
+@keyframes lock{0%,55%,100%{transform:translateY(0)}65%,85%{transform:translateY(-9px)}}
+.scan{animation:scan 5s linear infinite}
+@keyframes scan{from{transform:translateY(-80px)}to{transform:translateY(330px)}}
+.blink{animation:blink 1s steps(1,end) infinite}
+@keyframes blink{50%{opacity:0}}
+.g1{opacity:0;animation:g1 6s steps(1,end) infinite}
+.g2{opacity:0;animation:g2 6s steps(1,end) infinite}
+@keyframes g1{0%,90%,94%,100%{opacity:0;transform:none}91%{opacity:.8;transform:translate(-6px,2px)}93%{opacity:.6;transform:translate(4px,-1px)}}
+@keyframes g2{0%,90%,94%,100%{opacity:0;transform:none}91.5%{opacity:.8;transform:translate(6px,-2px)}93%{opacity:.6;transform:translate(-3px,1px)}}
+.sweep{animation:sweep 4s ease-in-out infinite}
+@keyframes sweep{from{transform:translateX(-300px)}to{transform:translateX(1300px)}}
+.dot{animation:blink 1.4s steps(1,end) infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+ <clipPath id="frame"><rect width="1200" height="320" rx="20"/></clipPath>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060a18"/><stop offset=".55" stop-color="#141038"/><stop offset="1" stop-color="#2b0b3f"/>
+ </linearGradient>
+ <radialGradient id="gc"><stop offset="0" stop-color="#22d3ee" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+ <radialGradient id="gp"><stop offset="0" stop-color="#f472b6" stop-opacity=".35"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-opacity=".10"/></pattern>
+ <linearGradient id="title" x1="0" y1="0" x2=".5" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+  <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="6s" repeatCount="indefinite"/>
+ </linearGradient>
+ <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+ <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".85" stop-color="#22d3ee" stop-opacity=".10"/><stop offset="1" stop-color="#67e8f9" stop-opacity=".35"/></linearGradient>
+ <linearGradient id="sweepG" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="lockG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <filter id="neon" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1200" height="320" fill="url(#bg)"/>
+ <rect class="grid" width="1280" height="400" fill="url(#grid)"/>
+ <circle class="glow" cx="230" cy="160" r="260" fill="url(#gc)"/>
+ <circle class="glow2" cx="1080" cy="40" r="320" fill="url(#gp)"/>
+ <g>
+  <text class="rain" style="animation-duration:9s;animation-delay:0s" fill="#22d3ee" fill-opacity="0.1"><tspan x="48" dy="22">0</tspan><tspan x="48" dy="22">0</tspan><tspan x="48" dy="22">0</tspan><tspan x="48" dy="22">0</tspan><tspan x="48" dy="22">1</tspan><tspan x="48" dy="22">1</tspan><tspan x="48" dy="22">1</tspan><tspan x="48" dy="22">1</tspan><tspan x="48" dy="22">1</tspan><tspan x="48" dy="22">1</tspan><tspan x="48" dy="22">1</tspan><tspan x="48" dy="22">1</tspan><tspan x="48" dy="22">0</tspan><tspan x="48" dy="22">1</tspan></text>
+  <text class="rain" style="animation-duration:12s;animation-delay:-4s" fill="#22d3ee" fill-opacity="0.07"><tspan x="150" dy="22">1</tspan><tspan x="150" dy="22">0</tspan><tspan x="150" dy="22">1</tspan><tspan x="150" dy="22">1</tspan><tspan x="150" dy="22">0</tspan><tspan x="150" dy="22">0</tspan><tspan x="150" dy="22">0</tspan><tspan x="150" dy="22">1</tspan><tspan x="150" dy="22">0</tspan><tspan x="150" dy="22">0</tspan><tspan x="150" dy="22">0</tspan><tspan x="150" dy="22">0</tspan><tspan x="150" dy="22">1</tspan><tspan x="150" dy="22">0</tspan></text>
+  <text class="rain" style="animation-duration:10s;animation-delay:-7s" fill="#22d3ee" fill-opacity="0.06"><tspan x="330" dy="22">1</tspan><tspan x="330" dy="22">1</tspan><tspan x="330" dy="22">0</tspan><tspan x="330" dy="22">0</tspan><tspan x="330" dy="22">0</tspan><tspan x="330" dy="22">0</tspan><tspan x="330" dy="22">0</tspan><tspan x="330" dy="22">0</tspan><tspan x="330" dy="22">0</tspan><tspan x="330" dy="22">0</tspan><tspan x="330" dy="22">1</tspan><tspan x="330" dy="22">0</tspan><tspan x="330" dy="22">1</tspan><tspan x="330" dy="22">0</tspan></text>
+  <text class="rain" style="animation-duration:13s;animation-delay:-2s" fill="#22d3ee" fill-opacity="0.05"><tspan x="560" dy="22">1</tspan><tspan x="560" dy="22">1</tspan><tspan x="560" dy="22">1</tspan><tspan x="560" dy="22">0</tspan><tspan x="560" dy="22">1</tspan><tspan x="560" dy="22">0</tspan><tspan x="560" dy="22">0</tspan><tspan x="560" dy="22">1</tspan><tspan x="560" dy="22">1</tspan><tspan x="560" dy="22">1</tspan><tspan x="560" dy="22">0</tspan><tspan x="560" dy="22">1</tspan><tspan x="560" dy="22">1</tspan><tspan x="560" dy="22">0</tspan></text>
+  <text class="rain" style="animation-duration:11s;animation-delay:-9s" fill="#22d3ee" fill-opacity="0.06"><tspan x="760" dy="22">1</tspan><tspan x="760" dy="22">0</tspan><tspan x="760" dy="22">1</tspan><tspan x="760" dy="22">0</tspan><tspan x="760" dy="22">1</tspan><tspan x="760" dy="22">1</tspan><tspan x="760" dy="22">1</tspan><tspan x="760" dy="22">1</tspan><tspan x="760" dy="22">1</tspan><tspan x="760" dy="22">0</tspan><tspan x="760" dy="22">1</tspan><tspan x="760" dy="22">1</tspan><tspan x="760" dy="22">0</tspan><tspan x="760" dy="22">0</tspan></text>
+  <text class="rain" style="animation-duration:9s;animation-delay:-5s" fill="#22d3ee" fill-opacity="0.08"><tspan x="930" dy="22">1</tspan><tspan x="930" dy="22">1</tspan><tspan x="930" dy="22">0</tspan><tspan x="930" dy="22">0</tspan><tspan x="930" dy="22">1</tspan><tspan x="930" dy="22">1</tspan><tspan x="930" dy="22">0</tspan><tspan x="930" dy="22">0</tspan><tspan x="930" dy="22">1</tspan><tspan x="930" dy="22">1</tspan><tspan x="930" dy="22">0</tspan><tspan x="930" dy="22">1</tspan><tspan x="930" dy="22">1</tspan><tspan x="930" dy="22">0</tspan></text>
+  <text class="rain" style="animation-duration:12s;animation-delay:-1s" fill="#22d3ee" fill-opacity="0.09"><tspan x="1060" dy="22">0</tspan><tspan x="1060" dy="22">1</tspan><tspan x="1060" dy="22">0</tspan><tspan x="1060" dy="22">0</tspan><tspan x="1060" dy="22">1</tspan><tspan x="1060" dy="22">1</tspan><tspan x="1060" dy="22">0</tspan><tspan x="1060" dy="22">1</tspan><tspan x="1060" dy="22">0</tspan><tspan x="1060" dy="22">0</tspan><tspan x="1060" dy="22">1</tspan><tspan x="1060" dy="22">0</tspan><tspan x="1060" dy="22">0</tspan><tspan x="1060" dy="22">0</tspan></text>
+  <text class="rain" style="animation-duration:10s;animation-delay:-6s" fill="#22d3ee" fill-opacity="0.11"><tspan x="1160" dy="22">1</tspan><tspan x="1160" dy="22">0</tspan><tspan x="1160" dy="22">1</tspan><tspan x="1160" dy="22">1</tspan><tspan x="1160" dy="22">0</tspan><tspan x="1160" dy="22">1</tspan><tspan x="1160" dy="22">1</tspan><tspan x="1160" dy="22">1</tspan><tspan x="1160" dy="22">1</tspan><tspan x="1160" dy="22">0</tspan><tspan x="1160" dy="22">0</tspan><tspan x="1160" dy="22">0</tspan><tspan x="1160" dy="22">0</tspan><tspan x="1160" dy="22">1</tspan></text>
+ </g>
+ <rect class="scan" width="1200" height="80" fill="url(#scanG)"/>
+
+ <circle class="ring" cx="230" cy="160" r="96" fill="none" stroke="#22d3ee" stroke-width="2"/>
+ <circle class="ring" style="animation-delay:1s" cx="230" cy="160" r="96" fill="none" stroke="#a78bfa" stroke-width="2"/>
+ <circle class="ring" style="animation-delay:2s" cx="230" cy="160" r="96" fill="none" stroke="#f472b6" stroke-width="2"/>
+ <circle cx="230" cy="160" r="118" fill="none" stroke="#a78bfa" stroke-opacity=".3" stroke-dasharray="4 10"/>
+ <g class="orbit"><circle cx="230" cy="42" r="5" fill="#22d3ee" filter="url(#soft)"/></g>
+ <g class="orbit2"><circle cx="230" cy="290" r="4" fill="#f472b6" filter="url(#soft)"/></g>
+ <g transform="translate(230 160)">
+  <path d="M0,-80 L64,-56 L64,-6 C64,38 36,64 0,82 C-36,64 -64,38 -64,-6 L-64,-56 Z" fill="#0b1229" fill-opacity=".88" stroke="url(#edge)" stroke-width="4" stroke-linejoin="round" filter="url(#neon)"/>
+  <g class="shackle"><path d="M-15,-4 V-20 A15,15 0 0 1 15,-20 V-4" fill="none" stroke="#67e8f9" stroke-width="7" stroke-linecap="round"/></g>
+  <rect x="-26" y="-6" width="52" height="42" rx="8" fill="url(#lockG)"/>
+  <circle cx="0" cy="11" r="6" fill="#0b1229"/>
+  <rect x="-2.5" y="13" width="5" height="12" rx="2" fill="#0b1229"/>
+ </g>
+
+ <g class="sans" font-weight="800" font-size="72">
+  <text class="g1" x="400" y="150" fill="#22d3ee" textLength="740" lengthAdjust="spacingAndGlyphs">CYBER SECURITY</text>
+  <text class="g2" x="400" y="150" fill="#f472b6" textLength="740" lengthAdjust="spacingAndGlyphs">CYBER SECURITY</text>
+  <text x="400" y="150" fill="url(#title)" textLength="740" lengthAdjust="spacingAndGlyphs" filter="url(#soft)">CYBER SECURITY</text>
+ </g>
+ <text class="mono" x="402" y="200" font-size="22" fill="#94a3b8" xml:space="preserve" textLength="422" lengthAdjust="spacing"><tspan fill="#f472b6">&gt;</tspan> student_profile <tspan fill="#22d3ee">--class</tspan> <tspan fill="#fbbf24">69-TCT</tspan></text>
+ <rect class="blink" x="834" y="183" width="12" height="22" fill="#22d3ee"/>
+ <text class="sans" x="402" y="250" font-size="17" font-weight="600" letter-spacing="5" fill="#e2e8f0" fill-opacity=".85">PONGSAKORN SRISAKAT · MEWWI</text>
+
+ <g class="mono" font-size="14" letter-spacing="2">
+  <circle class="dot" cx="1008" cy="37" r="5" fill="#4ade80"/>
+  <text x="1164" y="42" text-anchor="end" fill="#4ade80">SYSTEM SECURE</text>
+  <text x="1164" y="294" text-anchor="end" fill="#64748b">69-TCT · 2026</text>
+ </g>
+
+ <rect y="314" width="1200" height="6" fill="url(#edge)"/>
+ <rect class="sweep" y="312" width="240" height="10" fill="url(#sweepG)" opacity=".7"/>
+ <rect width="1200" height="320" rx="20" fill="none" stroke="url(#edge)" stroke-opacity=".5" stroke-width="2"/>
+</g>
+</svg>

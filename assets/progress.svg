@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img" aria-labelledby="t">
+<title id="t">Loading skill: secure coding</title>
+<style>
+text{font:15px 'SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace}
+.fill{transform-box:fill-box;transform-origin:left center;animation:fill 7.0s ease-in-out infinite}
+@keyframes fill{0%,8%{transform:scaleX(0)}62%,92%{transform:scaleX(1);opacity:1}98%,100%{transform:scaleX(1);opacity:0}}
+.loading{animation:loading 7.0s steps(1,end) infinite}
+@keyframes loading{0%{opacity:1}62%,100%{opacity:0}}
+.ready{animation:ready 7.0s steps(1,end) infinite}
+@keyframes ready{0%{opacity:0}62%{opacity:1}98%,100%{opacity:0}}
+.blink{animation:blink .8s steps(1,end) infinite}
+@keyframes blink{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.loading{opacity:0}}
+</style>
+<defs>
+ <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+ <pattern id="stripes" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-30)">
+  <rect width="10" height="20" fill="#fff" fill-opacity=".18"/>
+  <animateTransform attributeName="patternTransform" type="translate" additive="sum" from="0 0" to="20 0" dur=".8s" repeatCount="indefinite"/>
+ </pattern>
+ <clipPath id="track"><rect x="24" y="58" width="852" height="20" rx="10"/></clipPath>
+ <filter id="glow" x="-5%" y="-100%" width="110%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect x="1" y="1" width="898" height="102" rx="16" fill="#0d1117" stroke="url(#edge)" stroke-width="2"/>
+<text x="24" y="38" fill="#94a3b8" xml:space="preserve"><tspan fill="#f472b6">$</tspan> loading skill: <tspan fill="#22d3ee">secure_coding</tspan></text>
+<g text-anchor="end">
+ <text class="loading" x="876" y="38" fill="#fbbf24"><tspan class="blink">LOADING...</tspan></text>
+ <text class="ready" x="876" y="38" fill="#4ade80" font-weight="700">100% READY</text>
+</g>
+<rect x="24" y="58" width="852" height="20" rx="10" fill="#1e293b"/>
+<g class="fill">
+ <rect x="24" y="58" width="852" height="20" rx="10" fill="url(#edge)" filter="url(#glow)" opacity=".6"/>
+ <g clip-path="url(#track)">
+  <rect x="24" y="58" width="852" height="20" fill="url(#edge)"/>
+  <rect x="24" y="58" width="852" height="20" fill="url(#stripes)"/>
+ </g>
+</g>
+</svg>
