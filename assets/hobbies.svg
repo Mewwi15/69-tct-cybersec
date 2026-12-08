@@ -25,7 +25,7 @@
 .spin{transform-box:fill-box;transform-origin:center;animation:spin .45s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .speed{opacity:0;animation:speed .8s linear infinite}
-@keyframes speed{0%{transform:translateX(30px);opacity:0}30%{opacity:.85}100%{transform:translateX(-70px);opacity:0}}
+@keyframes speed{0%{transform:translateX(10px);opacity:0}30%{opacity:.85}100%{transform:translateX(-60px);opacity:0}}
 .beam{animation:flicker 2.2s ease-in-out infinite}
 @keyframes flicker{0%,100%{opacity:.75}50%{opacity:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
@@ -35,7 +35,8 @@
  <linearGradient id="e2" x1="0" x2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset="1" stop-color="#3b0d4a"/></linearGradient>
  <radialGradient id="horizon" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#f472b6" stop-opacity=".45"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
- <linearGradient id="carG" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".6" stop-color="#f472b6"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+ <linearGradient id="carG" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="228" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset=".6" stop-color="#f472b6"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+ <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>
  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#67e8f9" stop-opacity=".9"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
  <linearGradient id="beamG" x1="0" x2="1"><stop offset="0" stop-color="#fde68a" stop-opacity=".55"/><stop offset="1" stop-color="#fde68a" stop-opacity="0"/></linearGradient>
  <clipPath id="c2"><rect x="465" width="435" height="250" rx="18"/></clipPath>
@@ -154,24 +155,28 @@
  <rect x="465" y="190" width="435" height="60" fill="#0f0d1f"/>
  <line x1="465" x2="900" y1="190" y2="190" stroke="#a78bfa" stroke-opacity=".5" stroke-width="2"/>
  <line class="dash" x1="465" x2="900" y1="226" y2="226" stroke="#fbbf24" stroke-opacity=".85" stroke-width="3" stroke-dasharray="22 18"/>
- <g transform="translate(548 214)">
-  <ellipse cx="111" cy="2" rx="112" ry="6" fill="#000" opacity=".5"/>
-  <line class="speed" style="animation-delay:0s" x1="-60" x2="-14" y1="-58" y2="-58" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/><line class="speed" style="animation-delay:0.25s" x1="-80" x2="-20" y1="-40" y2="-40" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/><line class="speed" style="animation-delay:0.5s" x1="-50" x2="-12" y1="-24" y2="-24" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
-  <polygon class="beam" points="216,-38 330,-70 330,-4" fill="url(#beamG)"/>
+ <g transform="translate(556 214)">
+  <ellipse cx="115" cy="1" rx="112" ry="5" fill="#000" opacity=".55"/>
+  <line class="speed" style="animation-delay:0s" x1="-70" x2="-30" y1="-48" y2="-48" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/><line class="speed" style="animation-delay:0.25s" x1="-92" x2="-36" y1="-32" y2="-32" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/><line class="speed" style="animation-delay:0.5s" x1="-66" x2="-30" y1="-18" y2="-18" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+  <polygon class="beam" points="224,-28 330,-60 330,-2" fill="url(#beamG)"/>
   <g class="bob">
-   <path d="M-4,-52 H26 V-47 H-4 Z M8,-47 L10,-41 M20,-47 L22,-41" fill="#a78bfa" stroke="#a78bfa" stroke-width="2"/>
-   <path d="M0,-24 C0,-34 6,-40 22,-42 L70,-47 C88,-62 108,-70 136,-69 C154,-68 168,-60 184,-49 L208,-44 C218,-42 222,-34 222,-26 L222,-18 C222,-14 219,-12 215,-12 L5,-12 C2,-12 0,-15 0,-18 Z" fill="url(#carG)"/>
-   <path d="M84,-48 C97,-60 113,-65 135,-64 C149,-63 160,-57 172,-49 Z" fill="url(#glass)"/>
-   <path d="M128,-64 L124,-48" stroke="#f472b6" stroke-width="3"/>
-   <path d="M30,-31 H204" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
-   <path d="M120,-46 V-15" stroke="#000" stroke-opacity=".25" stroke-width="1.5"/>
-   <path d="M206,-40 L220,-37 L218,-33 L206,-35 Z" fill="#fde68a" filter="url(#soft)"/>
-   <rect x="0" y="-36" width="8" height="5" rx="2" fill="#f43f5e" filter="url(#soft)"/>
-   <circle cx="52" cy="-18" r="21" fill="#0b0a17"/>
-   <circle cx="172" cy="-18" r="21" fill="#0b0a17"/>
-   <g transform="translate(52 -18)"><g class="spin"><circle r="17" fill="#111827" stroke="#475569" stroke-width="3"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(0)" stroke="#94a3b8" stroke-width="2.5"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(72)" stroke="#94a3b8" stroke-width="2.5"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(144)" stroke="#94a3b8" stroke-width="2.5"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(216)" stroke="#94a3b8" stroke-width="2.5"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(288)" stroke="#94a3b8" stroke-width="2.5"/><circle r="4" fill="#cbd5e1"/></g></g>
-   <g transform="translate(172 -18)"><g class="spin"><circle r="17" fill="#111827" stroke="#475569" stroke-width="3"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(0)" stroke="#94a3b8" stroke-width="2.5"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(72)" stroke="#94a3b8" stroke-width="2.5"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(144)" stroke="#94a3b8" stroke-width="2.5"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(216)" stroke="#94a3b8" stroke-width="2.5"/><line x1="0" y1="0" x2="0" y2="-13" transform="rotate(288)" stroke="#94a3b8" stroke-width="2.5"/><circle r="4" fill="#cbd5e1"/></g></g>
+   <path d="M30.8,-8 A19,19 0 1 1 65.2,-8 Z" fill="#05040c"/><path d="M162.8,-8 A19,19 0 1 1 197.2,-8 Z" fill="#05040c"/>
+   <path d="M14,-44 L16,-38.5 M27,-44 L29,-39.5" stroke="#8b5cf6" stroke-width="2.5"/>
+   <path d="M6,-47 H34 L36,-44 H8 Z" fill="#8b5cf6"/>
+   <path d="M6,-8 L30.8,-8 A19,19 0 1 1 65.2,-8 L162.8,-8 A19,19 0 1 1 197.2,-8 L218,-8 C224,-8 228,-12 228,-18 L227,-25 C226,-30 220,-33 210,-35 L168,-42 C152,-49 138,-58 122,-61 C104,-63 86,-61 72,-54 C58,-47 40,-41 20,-39 C8,-38 2,-34 2,-28 L2,-14 C2,-10 3,-8 6,-8 Z" fill="url(#carG)"/>
+   <path d="M6,-8 L30.8,-8 A19,19 0 1 1 65.2,-8 L162.8,-8 A19,19 0 1 1 197.2,-8 L218,-8 C224,-8 228,-12 228,-18 L227,-25 C226,-30 220,-33 210,-35 L168,-42 C152,-49 138,-58 122,-61 C104,-63 86,-61 72,-54 C58,-47 40,-41 20,-39 C8,-38 2,-34 2,-28 L2,-14 C2,-10 3,-8 6,-8 Z" fill="url(#shade)"/>
+   <path d="M70,-45 C84,-56 102,-59 120,-58 C134,-57 146,-51 158,-44 Z" fill="url(#glass)"/>
+   <path d="M117,-58.5 L113,-44" stroke="url(#carG)" stroke-width="3.5"/>
+   <path d="M152,-44 L157,-49 L162,-48 L160,-44 Z" fill="url(#carG)" stroke="#000" stroke-opacity=".2"/>
+   <path d="M14,-22 C70,-24 150,-26 222,-24" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+   <path d="M113,-43 C114,-32 114,-20 111,-9" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="1.2"/>
+   <rect x="96" y="-37" width="9" height="2" rx="1" fill="#000" fill-opacity=".3"/>
+   <path d="M66,-9 H162" stroke="#000" stroke-opacity=".35" stroke-width="2.5"/>
+   <path d="M209,-34.5 C217,-33 223,-30 226,-26 L214,-27.5 Z" fill="#fde68a" filter="url(#soft)"/>
+   <rect x="4" y="-32" width="14" height="3.5" rx="1.5" fill="#f43f5e" filter="url(#soft)"/>
   </g>
+  <g transform="translate(48 -16)"><g class="spin"><circle r="16" fill="#0b1120" stroke="#1e293b" stroke-width="2"/><circle r="11" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(0)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(72)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(144)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(216)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(288)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><circle r="3.5" fill="#e2e8f0"/></g></g>
+  <g transform="translate(180 -16)"><g class="spin"><circle r="16" fill="#0b1120" stroke="#1e293b" stroke-width="2"/><circle r="11" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(0)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(72)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(144)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(216)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-10.5" transform="rotate(288)" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/><circle r="3.5" fill="#e2e8f0"/></g></g>
  </g>
  <text class="label" x="489" y="38" fill="#f472b6">// CARS &amp; SPEED</text>
 </g>
